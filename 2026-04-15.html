@@ -1,0 +1,371 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>🤖 AI 新闻日报 · 2026-04-15</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Hiragino Sans GB", sans-serif;
+      background: #0f1117;
+      color: #e2e8f0;
+      min-height: 100vh;
+      padding: 40px 20px 80px;
+    }
+
+    .container {
+      max-width: 800px;
+      margin: 0 auto;
+    }
+
+    /* ── Header ── */
+    .header {
+      text-align: center;
+      margin-bottom: 40px;
+    }
+
+    .header h1 {
+      font-size: 2rem;
+      font-weight: 700;
+      background: linear-gradient(135deg, #60a5fa, #a78bfa, #34d399);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      background-clip: text;
+      margin-bottom: 16px;
+    }
+
+    .stats-box {
+      display: inline-flex;
+      flex-direction: column;
+      gap: 6px;
+      background: #1e2130;
+      border: 1px solid #2d3348;
+      border-radius: 12px;
+      padding: 14px 24px;
+      font-size: 0.9rem;
+      color: #94a3b8;
+      text-align: left;
+    }
+
+    .stats-box span strong {
+      color: #e2e8f0;
+    }
+
+    /* ── Source Section ── */
+    .source-section {
+      margin-bottom: 36px;
+    }
+
+    .source-title {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-size: 1.15rem;
+      font-weight: 600;
+      color: #cbd5e1;
+      margin-bottom: 16px;
+      padding-bottom: 10px;
+      border-bottom: 1px solid #2d3348;
+    }
+
+    .source-dot {
+      width: 10px;
+      height: 10px;
+      border-radius: 50%;
+      flex-shrink: 0;
+    }
+
+    .dot-tc { background: #60a5fa; box-shadow: 0 0 8px #60a5fa88; }
+    .dot-tv { background: #a78bfa; box-shadow: 0 0 8px #a78bfa88; }
+
+    /* ── Article Card ── */
+    .card {
+      background: #1a1f2e;
+      border: 1px solid #2d3348;
+      border-radius: 12px;
+      padding: 20px 22px;
+      margin-bottom: 12px;
+      transition: border-color 0.2s, transform 0.2s;
+      text-decoration: none;
+      display: block;
+      color: inherit;
+    }
+
+    .card:hover {
+      border-color: #4a5568;
+      transform: translateY(-2px);
+    }
+
+    .card-index {
+      font-size: 0.75rem;
+      font-weight: 600;
+      color: #475569;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      margin-bottom: 6px;
+    }
+
+    .card-title {
+      font-size: 1rem;
+      font-weight: 600;
+      color: #e2e8f0;
+      line-height: 1.5;
+      margin-bottom: 10px;
+    }
+
+    .card-summary {
+      font-size: 0.875rem;
+      color: #94a3b8;
+      line-height: 1.6;
+      margin-bottom: 12px;
+    }
+
+    .card-meta {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      margin-top: 14px;
+      padding-top: 12px;
+      border-top: 1px solid #252b3d;
+      font-size: 0.8rem;
+      color: #475569;
+    }
+
+    .card-meta-left {
+      display: flex;
+      align-items: center;
+      gap: 5px;
+      color: #64748b;
+      font-size: 0.78rem;
+    }
+
+    .card-meta-left svg {
+      opacity: 0.6;
+      flex-shrink: 0;
+    }
+
+    .card-meta a {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 5px 12px;
+      border-radius: 6px;
+      background: #1e3a5f;
+      color: #60a5fa;
+      text-decoration: none;
+      font-size: 0.78rem;
+      font-weight: 500;
+      transition: background 0.2s, color 0.2s;
+    }
+
+    .card-meta a svg { flex-shrink: 0; }
+
+    .card-meta a:hover {
+      background: #1d4ed8;
+      color: #fff;
+      text-decoration: none;
+    }
+
+    /* ── Footer ── */
+    .footer {
+      text-align: center;
+      font-size: 0.8rem;
+      color: #374151;
+      margin-top: 60px;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+
+    <!-- Header -->
+    <div class="header">
+      <h1>🤖 AI 新闻日报 · 2026-04-15</h1>
+      <div class="stats-box">
+        <span>📊 共收录 <strong>16</strong> 篇文章，来自 <strong>2</strong> 个源（TechCrunch、The Verge）</span>
+        <span>🕐 生成时间：<strong>2026-04-15 10:00</strong></span>
+      </div>
+    </div>
+
+    <!-- TechCrunch -->
+    <div class="source-section">
+      <div class="source-title">
+        <span class="source-dot dot-tc"></span>
+        TechCrunch
+      </div>
+
+      <a class="card" href="https://techcrunch.com/2026/04/14/anthropics-rise-is-giving-some-openai-investors-second-thoughts/" target="_blank">
+        <div class="card-index"># 1</div>
+        <div class="card-title">Anthropic 的快速崛起让部分 OpenAI 投资人开始动摇</div>
+        <div class="card-summary">Anthropic 的快速崛起令部分 OpenAI 投资人产生动摇，其 3800 亿美元估值相比 OpenAI 需要 1.2 万亿以上才能自洽的高价显得更具吸引力。</div>
+        <div class="card-meta">
+          <span class="card-meta-left"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>2026-04-15 02:31</span>
+          <a href="https://techcrunch.com/2026/04/14/anthropics-rise-is-giving-some-openai-investors-second-thoughts/" target="_blank"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>阅读原文</a>
+        </div>
+      </a>
+
+      <a class="card" href="https://techcrunch.com/2026/04/14/anthropic-co-founder-confirms-the-company-briefed-the-trump-administration-on-mythos/" target="_blank">
+        <div class="card-index"># 2</div>
+        <div class="card-title">Anthropic 联合创始人证实：公司曾就 Mythos 项目向特朗普政府进行简报</div>
+        <div class="card-summary">Anthropic 联合创始人 Jack Clark 证实公司曾就 Mythos 项目向特朗普政府进行简报，并解释了在起诉政府的同时仍保持合作的战略考量。</div>
+        <div class="card-meta">
+          <span class="card-meta-left"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>2026-04-14 18:09</span>
+          <a href="https://techcrunch.com/2026/04/14/anthropic-co-founder-confirms-the-company-briefed-the-trump-administration-on-mythos/" target="_blank"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>阅读原文</a>
+        </div>
+      </a>
+
+      <a class="card" href="https://techcrunch.com/2026/04/14/max-hodaks-science-corp-is-preparing-to-place-its-first-sensor-in-a-human-brain/" target="_blank">
+        <div class="card-index"># 3</div>
+        <div class="card-title">Max Hodak 的 Science Corp. 即将完成首例人脑传感器植入</div>
+        <div class="card-summary">Max Hodak 创立的 Science Corp. 即将完成首例人脑传感器植入，该设备有望通过微电刺激修复受损神经细胞、治疗多种神经系统疾病。</div>
+        <div class="card-meta">
+          <span class="card-meta-left"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>2026-04-14 17:13</span>
+          <a href="https://techcrunch.com/2026/04/14/max-hodaks-science-corp-is-preparing-to-place-its-first-sensor-in-a-human-brain/" target="_blank"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>阅读原文</a>
+        </div>
+      </a>
+
+      <a class="card" href="https://techcrunch.com/2026/04/14/google-adds-ai-skills-to-chrome-to-help-you-save-favorite-workflows/" target="_blank">
+        <div class="card-index"># 4</div>
+        <div class="card-title">谷歌为 Chrome 新增 AI Skills 功能，可保存常用工作流</div>
+        <div class="card-summary">谷歌为 Chrome 新增"Skills"功能，用户可将常用 AI 提示词保存并跨页面一键复用，进一步深化 Gemini 与浏览器的整合。</div>
+        <div class="card-meta">
+          <span class="card-meta-left"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>2026-04-14 17:00</span>
+          <a href="https://techcrunch.com/2026/04/14/google-adds-ai-skills-to-chrome-to-help-you-save-favorite-workflows/" target="_blank"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>阅读原文</a>
+        </div>
+      </a>
+
+      <a class="card" href="https://techcrunch.com/2026/04/14/join-the-first-strictlyvc-of-2026-in-sf-with-leaders-from-tdk-ventures-and-replits-co-founder/" target="_blank">
+        <div class="card-index"># 5</div>
+        <div class="card-title">StrictlyVC 旧金山峰会即将举办，汇聚 TDK Ventures、Replit 等科技领袖</div>
+        <div class="card-summary">StrictlyVC 旧金山峰会将于 4 月 30 日举办，届时将汇聚 TDK Ventures、Replit 等机构的科技投资与创业领袖共同探讨行业前沿。</div>
+        <div class="card-meta">
+          <span class="card-meta-left"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>2026-04-14 15:30</span>
+          <a href="https://techcrunch.com/2026/04/14/join-the-first-strictlyvc-of-2026-in-sf-with-leaders-from-tdk-ventures-and-replits-co-founder/" target="_blank"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>阅读原文</a>
+        </div>
+      </a>
+
+      <a class="card" href="https://techcrunch.com/2026/04/14/google-brings-its-gemini-personal-intelligence-feature-to-india/" target="_blank">
+        <div class="card-index"># 6</div>
+        <div class="card-title">谷歌将 Gemini 个人智能功能扩展至印度市场</div>
+        <div class="card-summary">谷歌将 Gemini 个人智能功能推向印度市场，用户可接入 Gmail、Photos 等账户获取基于个人数据的个性化 AI 回答。</div>
+        <div class="card-meta">
+          <span class="card-meta-left"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>2026-04-14 14:48</span>
+          <a href="https://techcrunch.com/2026/04/14/google-brings-its-gemini-personal-intelligence-feature-to-india/" target="_blank"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>阅读原文</a>
+        </div>
+      </a>
+
+      <a class="card" href="https://techcrunch.com/2026/04/14/how-vibe-coding-app-anything-is-rebuilding-after-getting-booted-from-the-app-store-twice/" target="_blank">
+        <div class="card-index"># 7</div>
+        <div class="card-title">两度被 App Store 下架后，氛围编程应用 Anything 如何重振旗鼓</div>
+        <div class="card-summary">"氛围编程"应用 Anything 两度遭 App Store 下架后，计划推出桌面伴侣应用，以继续辅助用户进行移动端开发。</div>
+        <div class="card-meta">
+          <span class="card-meta-left"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>2026-04-14 14:22</span>
+          <a href="https://techcrunch.com/2026/04/14/how-vibe-coding-app-anything-is-rebuilding-after-getting-booted-from-the-app-store-twice/" target="_blank"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>阅读原文</a>
+        </div>
+      </a>
+
+      <a class="card" href="https://techcrunch.com/2026/04/13/openai-has-bought-ai-personal-finance-startup-hiro/" target="_blank">
+        <div class="card-index"># 8</div>
+        <div class="card-title">OpenAI 收购 AI 个人理财初创公司 Hiro</div>
+        <div class="card-summary">OpenAI 收购 AI 个人理财初创公司 Hiro，计划将金融规划能力整合进 ChatGPT，进军个人财务管理赛道。</div>
+        <div class="card-meta">
+          <span class="card-meta-left"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>2026-04-14 00:23</span>
+          <a href="https://techcrunch.com/2026/04/13/openai-has-bought-ai-personal-finance-startup-hiro/" target="_blank"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>阅读原文</a>
+        </div>
+      </a>
+    </div>
+
+    <!-- The Verge -->
+    <div class="source-section">
+      <div class="source-title">
+        <span class="source-dot dot-tv"></span>
+        The Verge
+      </div>
+
+      <a class="card" href="https://www.theverge.com/ai-artificial-intelligence/911778/ai-violence-sam-altman-home" target="_blank">
+        <div class="card-index"># 9</div>
+        <div class="card-title">针对山姆·奥特曼的袭击，是对整个 AI 世界的警示</div>
+        <div class="card-summary">针对 OpenAI CEO 山姆·奥特曼及 AI 数据中心的系列暴力袭击，折射出公众对 AI 快速扩张的深层恐惧，为整个 AI 行业敲响了安全警钟。</div>
+        <div class="card-meta">
+          <span class="card-meta-left"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>2026-04-14 18:04</span>
+          <a href="https://www.theverge.com/ai-artificial-intelligence/911778/ai-violence-sam-altman-home" target="_blank"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>阅读原文</a>
+        </div>
+      </a>
+
+      <a class="card" href="https://www.theverge.com/tech/911658/google-chrome-gemini-ai-skills-availability-launch" target="_blank">
+        <div class="card-index"># 10</div>
+        <div class="card-title">Chrome 新功能：将 AI 提示词保存为可复用的"Skills"</div>
+        <div class="card-summary">谷歌为 Chrome 推出"Skills"功能，让用户将 AI 提示词保存为可跨页面一键调用的可复用工作流，大幅简化重复性 AI 任务操作。</div>
+        <div class="card-meta">
+          <span class="card-meta-left"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>2026-04-14 17:00</span>
+          <a href="https://www.theverge.com/tech/911658/google-chrome-gemini-ai-skills-availability-launch" target="_blank"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>阅读原文</a>
+        </div>
+      </a>
+
+      <a class="card" href="https://www.theverge.com/ai-artificial-intelligence/911579/google-synthid-ai-watermarking-system-reverse-engineered" target="_blank">
+        <div class="card-index"># 11</div>
+        <div class="card-title">谷歌的 AI 水印系统 SynthID 被逆向破解了？</div>
+        <div class="card-summary">一名开发者声称仅凭 200 张 Gemini 生成图像便逆向破解了谷歌 SynthID 水印系统，可任意剥离或伪造 AI 标记，但谷歌否认此说法。</div>
+        <div class="card-meta">
+          <span class="card-meta-left"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>2026-04-14 13:53</span>
+          <a href="https://www.theverge.com/ai-artificial-intelligence/911579/google-synthid-ai-watermarking-system-reverse-engineered" target="_blank"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>阅读原文</a>
+        </div>
+      </a>
+
+      <a class="card" href="https://www.theverge.com/ai-artificial-intelligence/911423/openai-sam-altman-attack" target="_blank">
+        <div class="card-index"># 12</div>
+        <div class="card-title">Daniel Moreno-Gama 因袭击奥特曼住所及 OpenAI 总部面临联邦指控</div>
+        <div class="card-summary">德克萨斯男子 Daniel Moreno-Gama 因涉嫌向 OpenAI CEO 奥特曼住所投掷燃烧瓶并企图闯入 OpenAI 总部，被提起联邦刑事指控。</div>
+        <div class="card-meta">
+          <span class="card-meta-left"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>2026-04-14 00:02</span>
+          <a href="https://www.theverge.com/ai-artificial-intelligence/911423/openai-sam-altman-attack" target="_blank"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>阅读原文</a>
+        </div>
+      </a>
+
+      <a class="card" href="https://www.theverge.com/ai-artificial-intelligence/911267/ai-influencers-coachella" target="_blank">
+        <div class="card-index"># 13</div>
+        <div class="card-title">AI 网红"无处不在"地涌现在科切拉音乐节</div>
+        <div class="card-summary">AI 生成的虚拟网红大量涌现于科切拉音乐节的社交媒体，以假乱真的现象引发对 AI 内容泛滥的广泛关注。</div>
+        <div class="card-meta">
+          <span class="card-meta-left"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>2026-04-13 19:53</span>
+          <a href="https://www.theverge.com/ai-artificial-intelligence/911267/ai-influencers-coachella" target="_blank"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>阅读原文</a>
+        </div>
+      </a>
+
+      <a class="card" href="https://www.theverge.com/ai-artificial-intelligence/911118/openai-memo-cro-ai-competition-anthropic" target="_blank">
+        <div class="card-index"># 14</div>
+        <div class="card-title">独家披露：OpenAI 最新内部备忘录，矛头直指 Anthropic 等竞争对手</div>
+        <div class="card-summary">OpenAI 首席营收官内部备忘录曝光，强调须围绕 AI 产品构建用户壁垒并拓展企业业务，以应对包括 Anthropic 在内的激烈竞争。</div>
+        <div class="card-meta">
+          <span class="card-meta-left"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>2026-04-13 16:21</span>
+          <a href="https://www.theverge.com/ai-artificial-intelligence/911118/openai-memo-cro-ai-competition-anthropic" target="_blank"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>阅读原文</a>
+        </div>
+      </a>
+
+      <a class="card" href="https://www.theverge.com/tech/911080/microsoft-ai-openclaw-365-businesses" target="_blank">
+        <div class="card-index"># 15</div>
+        <div class="card-title">微软正测试将类 OpenClaw 的 AI 机器人引入 Copilot</div>
+        <div class="card-summary">微软正测试将类 OpenClaw 自主代理功能引入 Copilot，目标是让 Microsoft 365 能全天候自主执行任务，代替用户完成工作。</div>
+        <div class="card-meta">
+          <span class="card-meta-left"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>2026-04-13 15:41</span>
+          <a href="https://www.theverge.com/tech/911080/microsoft-ai-openclaw-365-businesses" target="_blank"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>阅读原文</a>
+        </div>
+      </a>
+
+      <a class="card" href="https://www.theverge.com/tech/910990/meta-ceo-mark-zuckerberg-ai-clone" target="_blank">
+        <div class="card-index"># 16</div>
+        <div class="card-title">据报道扎克伯格正打造 AI 数字分身，用于代替本人出席会议</div>
+        <div class="card-summary">据报道 Meta 正训练扎克伯格的 AI 数字分身，让其代理出席会议并与员工互动，未来或向创作者开放类似功能。</div>
+        <div class="card-meta">
+          <span class="card-meta-left"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>2026-04-13 13:40</span>
+          <a href="https://www.theverge.com/tech/910990/meta-ceo-mark-zuckerberg-ai-clone" target="_blank"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>阅读原文</a>
+        </div>
+      </a>
+    </div>
+
+    <div class="footer">由 allen 生成 · 2026-04-15 10:00</div>
+  </div>
+</body>
+</html>
